@@ -1,0 +1,160 @@
+.payment-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa 0%, #e4e8eb 100%);
+  padding: 3rem 1rem;
+}
+
+.payment-card {
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.payment-card:hover {
+  transform: translateY(-5px);
+}
+
+.payment-card .card-header {
+  background: linear-gradient(45deg, #2193b0, #6dd5ed);
+  padding: 1.5rem;
+  border: none;
+}
+
+.payment-card .card-header h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  color: white;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.payment-card .card-body {
+  padding: 2rem;
+  background: white;
+}
+
+.form-label {
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+}
+
+.form-control-lg, .form-select-lg {
+  border: 2px solid #e9ecef;
+  border-radius: 10px;
+  padding: 1rem;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.form-control-lg:focus, .form-select-lg:focus {
+  border-color: #2193b0;
+  box-shadow: 0 0 0 0.2rem rgba(33, 147, 176, 0.2);
+}
+
+.form-control-lg::placeholder {
+  color: #adb5bd;
+}
+
+/* Card number input styling */
+.form-control-lg[placeholder="1234 5678 9012 3456"] {
+  letter-spacing: 1px;
+  font-family: monospace;
+}
+
+/* Payment method selector styling */
+.form-select-lg {
+  background-color: white;
+  cursor: pointer;
+}
+
+.form-select-lg:hover {
+  border-color: #2193b0;
+}
+
+/* Submit button styling */
+.payment-button {
+  background: linear-gradient(45deg, #2193b0, #6dd5ed);
+  border: none;
+  border-radius: 10px;
+  padding: 1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+}
+
+.payment-button:hover:not(:disabled) {
+  background: linear-gradient(45deg, #1b7a94, #5cbad1);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(33, 147, 176, 0.3);
+}
+
+.payment-button:disabled {
+  background: #e9ecef;
+  cursor: not-allowed;
+}
+
+/* Alert styling */
+.alert-danger {
+  background-color: #fff5f5;
+  color: #e53e3e;
+  border: none;
+  border-radius: 10px;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Card details section */
+.card-details {
+  background: #f8fafc;
+  border-radius: 10px;
+  padding: 1.5rem;
+  margin-top: 1rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .payment-container {
+    padding: 1rem;
+  }
+
+  .payment-card .card-header {
+    padding: 1rem;
+  }
+
+  .payment-card .card-header h2 {
+    font-size: 1.5rem;
+  }
+
+  .payment-card .card-body {
+    padding: 1.5rem;
+  }
+
+  .form-control-lg, .form-select-lg {
+    padding: 0.75rem;
+  }
+}
+
+/* Card type indicators */
+.card-type-indicator {
+  position: absolute;
+  right: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.5rem;
+  color: #adb5bd;
+}
+
+/* Loading animation */
+@keyframes pulse {
+  0% { opacity: 1; }
+  50% { opacity: 0.5; }
+  100% { opacity: 1; }
+}
+
+.payment-button:disabled {
+  animation: pulse 1.5s infinite;
+} 
